@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gabricons93.github.io/avv-gabriele-consiglio/sitemap.xml
